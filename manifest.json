@@ -1,0 +1,23 @@
+{
+  "id": "video-wallpaper",
+  "name": "视频壁纸",
+  "version": "1.0.0",
+  "description": "把任意本地视频设为 EchoMusic 的全局动态背景，支持随时更换、遮罩浓度与背景模糊调节。",
+  "author": "Wy12aa",
+  "main": "index.js",
+  "icon": "icon.svg",
+  "capabilities": {
+    "theme": true,
+    "localFiles": true
+  },
+  "requires": {
+    "echoMusicVersion": ">=2.3.2-beta.10"
+  },
+  "tags": [
+    "appearance",
+    "theme",
+    "dynamic",
+    "wallpaper",
+    "video"
+  ]
+}

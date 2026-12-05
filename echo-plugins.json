@@ -4,9 +4,6 @@
   "plugins": [
     {
       "id": "video-wallpaper",
-      "name": "视频壁纸",
-      "description": "把任意本地视频设为 EchoMusic 的全局动态背景，支持随时更换、遮罩浓度与背景模糊调节。",
-      "author": "Wy12aa",
       "path": "",
       "repo": "https://github.com/Wy12aa/EchoMusic-video-wallpaper",
       "homepage": "https://github.com/Wy12aa/EchoMusic-video-wallpaper",
